@@ -1,5 +1,7 @@
 import axios from "axios";
 import React, { useEffect } from "react";
+import AOS from "aos";
+import "aos/dist/aos.css";
 import Home from "./pages/Home";
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import Explore from "./pages/Explore";
@@ -10,7 +12,13 @@ import Footer from "./components/Footer";
 import AuthorItems from "./components/author/AuthorItems";
 
 function App() {
-  return (
+  useEffect(() => {
+    AOS.init();
+  })
+  return ( 
+    <div data-aos="fade-up">
+
+    
     <Router>
       <Nav />
       <Routes>
@@ -22,6 +30,7 @@ function App() {
       </Routes>
       <Footer />
     </Router>
+    </div>
   );
 }
 

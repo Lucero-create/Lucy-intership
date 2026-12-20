@@ -49,6 +49,7 @@ const AuthorItems = ({ authorId, author }) => {
               ))
             : items.map((item) => (
                 <div
+                data-aos="fade-up"
                   className="col-lg-3 col-md-6 col-sm-6 col-xs-12"
                   key={item.id}
                 >

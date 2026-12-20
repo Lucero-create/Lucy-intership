@@ -36,7 +36,7 @@ const ItemDetails = () => {
 
   return (
     <div id="wrapper">
-      <div className="no-bottom no-top" id="content">
+      <div data-aos="fade-up" className="no-bottom no-top" id="content">
         <div id="top"></div>
         <section aria-label="section" className="mt90 sm-mt-0">
           <div className="container">
@@ -107,10 +107,9 @@ const ItemDetails = () => {
                                     alt=""
                                     style={{
                                       position: "relative",
-                                      
                                     }}
                                   />
-                                  
+
                                   <i
                                     className="fa fa-check"
                                     style={{
