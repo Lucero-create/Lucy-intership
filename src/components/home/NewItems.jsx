@@ -148,7 +148,7 @@ const NewItems = () => {
                                 <a href="/" target="_blank" rel="noreferrer">
                                   <i className="fa fa-twitter fa-lg"></i>
                                 </a>
-                                <a href="">
+                                <a href="mailto:?subject=Check%20out%20this%20NFT">
                                   <i className="fa fa-envelope fa-lg"></i>
                                 </a>
                               </div>

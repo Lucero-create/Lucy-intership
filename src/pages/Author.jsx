@@ -11,7 +11,6 @@ const Author = () => {
   const [author, setAuthor] = useState(null);
   const [isFollowing, setIsFollowing] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
-  const [setCollections] = useState([]);
   const mountedRef = useRef(false);
 
   useEffect(() => {
@@ -25,7 +24,6 @@ const Author = () => {
 
         if (mountedRef.current) {
           setAuthor(response.data);
-          setCollections(response.data.collections || []);
         }
       } catch (error) {
         console.error("Error fetching author data:", error);
