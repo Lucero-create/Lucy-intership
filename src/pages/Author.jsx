@@ -11,7 +11,7 @@ const Author = () => {
   const [author, setAuthor] = useState(null);
   const [isFollowing, setIsFollowing] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
-  const [collections, setCollections] = useState([]);
+  const [setCollections] = useState([]);
   const mountedRef = useRef(false);
 
   useEffect(() => {

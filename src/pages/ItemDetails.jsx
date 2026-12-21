@@ -1,11 +1,11 @@
-import React, { useEffect, useState, useRef } from "react";
+import React, { useEffect, useState } from "react";
 import EthImage from "../images/ethereum.svg";
 import { Link, useParams } from "react-router-dom";
 import AuthorImage from "../images/author_thumbnail.jpg";
 import Skeleton from "../components/UI/Skeleton";
 
 const ItemDetails = () => {
-  const { nftId, nftImage } = useParams();
+  const { nftId } = useParams();
   const [item, setItem] = useState(null);
   const [loading, setLoading] = useState(true);
 

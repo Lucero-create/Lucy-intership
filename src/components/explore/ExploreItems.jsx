@@ -109,7 +109,7 @@ const ExploreItems = () => {
                       <div className="nft__item_share">
                         <h4>Share</h4>
                         <a
-                          href="#"
+                          href="/"
                           target="_blank"
                           rel="noreferrer"
                           onClick={(e) => e.preventDefault()}
@@ -118,14 +118,14 @@ const ExploreItems = () => {
                         </a>
 
                         <a
-                          href="#"
+                          href="/"
                           target="_blank"
                           rel="noreferrer"
                           onClick={(e) => e.preventDefault()}
                         >
                           <i className="fa fa-twitter fa-lg"></i>
                         </a>
-                        <a href="#" onClick={(e) => e.preventDefault()}>
+                        <a href="/" onClick={(e) => e.preventDefault()}>
                           <i className="fa fa-envelope fa-lg"></i>
                         </a>
                       </div>
