@@ -31,7 +31,7 @@ const NewItems = () => {
         console.error("Error fetching new items:", error);
       } finally {
         if (mountedRef.current) {
-           setIsLoading(false);
+          setIsLoading(false);
         }
       }
     };
@@ -189,5 +189,3 @@ const NewItems = () => {
 };
 
 export default NewItems;
-
-

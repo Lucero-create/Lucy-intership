@@ -6,6 +6,7 @@ import AuthorImage from "../images/author_thumbnail.jpg";
 import axios from "axios";
 import Skeleton from "../components/UI/Skeleton";
 
+
 const Author = () => {
   const { authorId } = useParams();
   const [author, setAuthor] = useState(null);
@@ -20,6 +21,7 @@ const Author = () => {
       try {
         const selectedAuthorId = authorId || "73855012";
         const url = `https://us-central1-nft-cloud-functions.cloudfunctions.net/authors?author=${selectedAuthorId}`;
+        
         const response = await axios.get(url);
 
         if (mountedRef.current) {

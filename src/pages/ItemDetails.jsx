@@ -98,7 +98,7 @@ const ItemDetails = () => {
                               borderRadius="50%"
                             />
                           ) : (
-                            <Link to={`/author/${item?.ownerName}`}>
+                            <Link to={`/author/${item?.ownerId}`}>
                               {item && (
                                 <>
                                   <img
@@ -128,7 +128,7 @@ const ItemDetails = () => {
                             <Skeleton width="100px" height="20px" />
                           ) : (
                             item && (
-                              <Link to={`/author/${item.ownerName}`}>
+                              <Link to={`/author/${item.ownerId}`}>
                                 {item.ownerName}
                               </Link>
                             )
