@@ -170,7 +170,7 @@ const ItemDetails = () => {
                           ) : (
                             item && (
                               <Link to={`/author/${item?.ownerId}`}>
-                                {item?.ownerName}
+                                {item?.creatorName}
                               </Link>
                             )
                           )}
