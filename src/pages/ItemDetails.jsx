@@ -150,14 +150,18 @@ const ItemDetails = () => {
                               borderRadius="50%"
                             />
                           ) : (
-                            <Link to="/author">
-                              <img
-                                className="lazy"
-                                src={item?.creatorImage || AuthorImage}
-                                alt=""
-                              />
-                              <i className="fa fa-check"></i>
-                            </Link>
+                            item && (
+                              <Link
+                                to={`/author/${item.creatorId || item.ownerId}`}
+                              >
+                                <img
+                                  className="lazy"
+                                  src={item.creatorImage || AuthorImage}
+                                  alt=""
+                                />
+                                <i className="fa fa-check"></i>
+                              </Link>
+                            )
                           )}
                         </div>
                         <div className="author_list_info">
@@ -165,8 +169,8 @@ const ItemDetails = () => {
                             <Skeleton width="100px" height="20px" />
                           ) : (
                             item && (
-                              <Link to={`/author/${item?.creatorName}`}>
-                                {item?.creatorName}
+                              <Link to={`/author/${item?.ownerId}`}>
+                                {item?.ownerName}
                               </Link>
                             )
                           )}
